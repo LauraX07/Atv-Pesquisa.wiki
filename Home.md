@@ -21,21 +21,21 @@
 
 ### 3.3 Exemplos
 
-<p>Alguns exemplos de testes funcionais são:
-* Cadastro: verificar se é possível cadastrar um novo usuário preenchendo corretamente os campos obrigatórios.
-* Login: verificar se o sistema permite que um usuário entre corretamente utilizando e-mail e senha válidos. 
-* Busca: verificar se o sistema apresenta os resultados corretos ao realizar uma pesquisa.
-* Carrinho de compras: verificar se um produto pode ser adicionado, removido e ter sua quantidade alterada..
-* Envio de formulário: verificar se os dados são enviados corretamente quando todos os campos obrigatórios são preenchidos.</p>
+<p>Alguns exemplos de testes funcionais são:</p>
+<p>* Cadastro: verificar se é possível cadastrar um novo usuário preenchendo corretamente os campos obrigatórios.</p>
+<p>* Login: verificar se o sistema permite que um usuário entre corretamente utilizando e-mail e senha válidos. </p>
+<p>* Busca: verificar se o sistema apresenta os resultados corretos ao realizar uma pesquisa.</p>
+<p>* Carrinho de compras: verificar se um produto pode ser adicionado, removido e ter sua quantidade alterada.</p>
+<p>* Envio de formulário: verificar se os dados são enviados corretamente quando todos os campos obrigatórios são preenchidos.</p>
 
 
 ### 3.4 Tipos de Testes Funcionais
-<p>
-* Teste de Unidade: verifica pequenas partes do sistema, como uma função ou método específico.
-* Teste de Sistema: avalia o sistema como um todo, verificando se suas funcionalidades * atendem aos requisitos.
-* Teste de Aceitação: verifica se o sistema atende às necessidades e expectativas do usuário ou cliente.
-* Teste de Regressão: verifica se alterações ou correções realizadas no sistema não causaram problemas em funcionalidades que já funcionavam.
-* Teste de Interface: verifica se a interação entre o usuário e o sistema funciona conforme esperado, incluindo botões, formulários, menus e mensagens.</p>
+
+<p>* Teste de Unidade: verifica pequenas partes do sistema, como uma função ou método específico.</p>
+<p>* Teste de Sistema: avalia o sistema como um todo, verificando se suas funcionalidades  atendem aos requisitos.</p>
+<p>* Teste de Aceitação: verifica se o sistema atende às necessidades e expectativas do usuário ou cliente.</p>
+<p>* Teste de Regressão: verifica se alterações ou correções realizadas no sistema não causaram problemas em funcionalidades que já funcionavam.</p>
+<p>* Teste de Interface: verifica se a interação entre o usuário e o sistema funciona conforme esperado, incluindo botões, formulários, menus e mensagens.</p>
 
 ## 4. Testes Não Funcionais
 
@@ -46,30 +46,30 @@
 <p>O principal objetivo é garantir que o software apresente qualidade, eficiência e confiabilidade durante seu funcionamento. Um sistema pode realizar corretamente suas funções, mas ainda apresenta problemas, como ser muito lento, difícil de utilizar ou apresentar falhas de segurança. Os testes não funcionais ajudam a identificar esses problemas.</p>
 
 ### 4.2 Principais Características
-<p>
-* Avaliam características de qualidade do software;
-* Verificam o comportamento do sistema em diferentes condições;
-* Avaliam desempenho, segurança e facilidade de uso;
-* Podem ser realizados em diferentes etapas do desenvolvimento;
-* Contribuem para uma melhor experiência do usuário;
-* Verificam os limites e a estabilidade do sistema.</p>
+
+<p>* Avaliam características de qualidade do software;</p>
+<p>* Verificam o comportamento do sistema em diferentes condições;</p>
+<p>* Avaliam desempenho, segurança e facilidade de uso;</p>
+<p>* Podem ser realizados em diferentes etapas do desenvolvimento;</p>
+<p>* Contribuem para uma melhor experiência do usuário;</p>
+<p>* Verificam os limites e a estabilidade do sistema.</p>
 
 ### 4.3 Exemplos
-<p>
-* Teste de Desempenho: verifica a velocidade e o tempo de resposta do sistema.
-* Teste de Carga: verifica como o sistema funciona quando vários usuários o utilizam simultaneamente.
-* Teste de Estresse: verifica o comportamento do sistema quando ele é submetido a uma quantidade de trabalho acima do normal.
-* Teste de Segurança: procura identificar vulnerabilidades e verificar se os dados estão protegidos.
-* Teste de Usabilidade: avalia se o sistema é fácil de entender e utilizar.</p>
+
+<p>* Teste de Desempenho: verifica a velocidade e o tempo de resposta do sistema.</p>
+<p>* Teste de Carga: verifica como o sistema funciona quando vários usuários o utilizam simultaneamente.</p>
+<p>* Teste de Estresse: verifica o comportamento do sistema quando ele é submetido a uma quantidade de trabalho acima do normal.</p>
+<p>* Teste de Segurança: procura identificar vulnerabilidades e verificar se os dados estão protegidos.</p>
+<p>* Teste de Usabilidade: avalia se o sistema é fácil de entender e utilizar.</p>
 
 ### 4.4 Principais Categorias
-<p>
-* Desempenho: avalia a velocidade, o tempo de resposta e o comportamento do sistema durante sua utilização.
-* Segurança: verifica se o sistema protege corretamente os dados e impede acessos não autorizados.
-* Usabilidade: avalia se o sistema é fácil de entender, aprender e utilizar.
-* Compatibilidade: verifica se o software funciona corretamente em diferentes dispositivos, navegadores e sistemas operacionais.
-* Confiabilidade:** verifica se o sistema consegue funcionar de forma estável e sem falhas durante determinado período.
-* Escalabilidade: avalia se o sistema consegue continuar funcionando adequadamente quando aumenta a quantidade de usuários ou de dados.</p>
+
+<p>* Desempenho: avalia a velocidade, o tempo de resposta e o comportamento do sistema durante sua utilização.</p>
+<p>* Segurança: verifica se o sistema protege corretamente os dados e impede acessos não autorizados.</p>
+<p>* Usabilidade: avalia se o sistema é fácil de entender, aprender e utilizar.</p>
+<p>* Compatibilidade: verifica se o software funciona corretamente em diferentes dispositivos, navegadores e sistemas operacionais.</p>
+<p>* Confiabilidade:** verifica se o sistema consegue funcionar de forma estável e sem falhas durante determinado período.</p>
+<p>* Escalabilidade: avalia se o sistema consegue continuar funcionando adequadamente quando aumenta a quantidade de usuários ou de dados.</p>
 
 ## 5. Conclusão
 
