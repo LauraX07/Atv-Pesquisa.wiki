@@ -68,7 +68,7 @@
 <p>* Segurança: verifica se o sistema protege corretamente os dados e impede acessos não autorizados.</p>
 <p>* Usabilidade: avalia se o sistema é fácil de entender, aprender e utilizar.</p>
 <p>* Compatibilidade: verifica se o software funciona corretamente em diferentes dispositivos, navegadores e sistemas operacionais.</p>
-<p>* Confiabilidade:** verifica se o sistema consegue funcionar de forma estável e sem falhas durante determinado período.</p>
+<p>* Confiabilidade: verifica se o sistema consegue funcionar de forma estável e sem falhas durante determinado período.</p>
 <p>* Escalabilidade: avalia se o sistema consegue continuar funcionando adequadamente quando aumenta a quantidade de usuários ou de dados.</p>
 
 ## 5. Conclusão
